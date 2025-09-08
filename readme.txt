@@ -1,4 +1,4 @@
-ASSIGNMENT - 2
+Course Registration System
 
 1. A seperate generic Feedback class has been created inside the course class and each subject's feedback is being stored in the feedbacks ArrayList
    whose path is Subject.feedbacks.
@@ -41,8 +41,6 @@ An arraylist of feedbacks is maintained which has the objects of class "Feedback
     
 
 
-
-ASSIGNMENT - 1
 
 GENERAL:
 1. Username of all three is kept unique while the uniqueness of complaints is done by complaint id and courses by course code.
